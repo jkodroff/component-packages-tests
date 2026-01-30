@@ -1,0 +1,12 @@
+{
+    "name": "package-add-test",
+    "main": "index.ts",
+    "devDependencies": {
+        "@types/node": "^18",
+        "typescript": "^5.0.0"
+    },
+    "dependencies": {
+        "@pulumi/my-package-name": "file:sdks/my-package-name",
+        "@pulumi/pulumi": "^3.113.0"
+    }
+}
